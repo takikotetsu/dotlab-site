@@ -28,6 +28,17 @@ a:hover { text-decoration:underline; }
 <a class="back" href="/en/">← .Lab</a>
 <h1>Release notes</h1>
 <p class="lead">Every .Lab release, newest first.</p>
+<div class="rel" id="1.5.13">
+<div class="ver"><h2>.Lab 1.5.13</h2>
+<span class="date">2026-12-01</span>
+<a class="anchor" href="#1.5.13">#</a></div>
+<p>Fixes offload speed dropping sharply partway through a job in the main window.</p>
+
+<ul>
+  <li><b>Partway through an offload, the speed could drop to almost nothing and the job would barely progress.</b> With Source re-read verify (paranoid mode) on, .Lab was re-reading already-copied files from the card while the copy was still running. The re-read now waits until the copy has finished</li>
+  <li><b>Stopping an offload could leave it on "Stopping…" for a long time.</b> It was waiting for a large file's re-read to finish before it could respond. It now stops partway through a re-read</li>
+</ul>
+</div>
 <div class="rel" id="1.5.12">
 <div class="ver"><h2>.Lab 1.5.12</h2>
 <span class="date">2026-11-27</span>

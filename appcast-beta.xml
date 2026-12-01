@@ -3,21 +3,22 @@
     <channel>
         <title>dotLab</title>
         <item>
-            <title>1.5.12</title>
-            <pubDate>Fri, 27 Nov 2026 21:21:01 +0900</pubDate>
+            <title>1.5.13</title>
+            <pubDate>Tue, 01 Dec 2026 19:23:28 +0900</pubDate>
             <sparkle:fullReleaseNotesLink>https://dotlab.kotetsu.work/release-notes/</sparkle:fullReleaseNotesLink>
             <sparkle:phasedRolloutInterval>172800</sparkle:phasedRolloutInterval>
-            <sparkle:version>383</sparkle:version>
-            <sparkle:shortVersionString>1.5.12</sparkle:shortVersionString>
+            <sparkle:version>385</sparkle:version>
+            <sparkle:shortVersionString>1.5.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>.Lab 1.5.12</h2>
-<p>メインウィンドウで、ウィンドウを狭めたときにボタンの文字が崩れていたのを直しました。</p>
+            <description><![CDATA[<h2>.Lab 1.5.13</h2>
+<p>メインウィンドウでの取り込みで、速度が途中で極端に落ちることがあったのを直しました。</p>
 
 <ul>
-  <li><b>「フォルダ監視」「修復コピー」「キューに追加」「取り込み開始」のボタンで、文字が1文字ずつ縦に並ぶことがありました。</b>ウィンドウの幅が足りないときに、ボタンの文字が折り返していたためです。折り返さないようにしました</li>
+  <li><b>取り込みの途中で速度が大きく落ちて、ほとんど進まなくなることがありました。</b>「ソース再読ベリファイ(パラノイアモード)」がオンのとき、コピーと同時に、コピー済みのファイルをカードから読み直していたためです。読み直しは、コピーが全部終わってから行うようにしました</li>
+  <li><b>取り込みを停止したとき、「停止中…」のまま長く待たされることがありました。</b>大きなファイルの読み直しが終わるまで、停止の操作に応えられずにいました。読み直しの途中でも止まるようにしました</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/v1.5.12/dotLab-1.5.12.dmg" length="5714532" type="application/octet-stream" sparkle:edSignature="Z9B2Anwlx9p0Up7ntjMgRINZ5HyPmWZaF+wjwopZx1pd+ePUkJQTKh5hR5e2djRDTwWT23FNg/KppmxLdUfnAg=="/>
+            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/v1.5.13/dotLab-1.5.13.dmg" length="5725277" type="application/octet-stream" sparkle:edSignature="opbMm9/R1nb01+gX8DHS9CjwocrNP0PEkDL4fAkoXHIjJQVPKs7fXFHuIaE3vgTnqu+deghdhWcoeOuV/V2YCQ=="/>
         </item>
     </channel>
 </rss>
