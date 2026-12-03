@@ -3,22 +3,22 @@
     <channel>
         <title>dotLab</title>
         <item>
-            <title>1.5.13</title>
-            <pubDate>Tue, 01 Dec 2026 19:23:28 +0900</pubDate>
+            <title>1.5.14</title>
+            <pubDate>Thu, 03 Dec 2026 17:03:53 +0900</pubDate>
             <sparkle:fullReleaseNotesLink>https://dotlab.kotetsu.work/release-notes/</sparkle:fullReleaseNotesLink>
             <sparkle:phasedRolloutInterval>172800</sparkle:phasedRolloutInterval>
-            <sparkle:version>385</sparkle:version>
-            <sparkle:shortVersionString>1.5.13</sparkle:shortVersionString>
+            <sparkle:version>387</sparkle:version>
+            <sparkle:shortVersionString>1.5.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>.Lab 1.5.13</h2>
-<p>メインウィンドウでの取り込みで、速度が途中で極端に落ちることがあったのを直しました。</p>
+            <description><![CDATA[<h2>.Lab 1.5.14</h2>
+<p>macOS 14 (Sonoma) で、右クリックのメニューが出なかったのを直しました。macOS 15 以降では起きていません。</p>
 
 <ul>
-  <li><b>取り込みの途中で速度が大きく落ちて、ほとんど進まなくなることがありました。</b>「ソース再読ベリファイ(パラノイアモード)」がオンのとき、コピーと同時に、コピー済みのファイルをカードから読み直していたためです。読み直しは、コピーが全部終わってから行うようにしました</li>
-  <li><b>取り込みを停止したとき、「停止中…」のまま長く待たされることがありました。</b>大きなファイルの読み直しが終わるまで、停止の操作に応えられずにいました。読み直しの途中でも止まるようにしました</li>
+  <li><b>メインウィンドウでプロジェクト名を右クリックしても、メニュー(名前を変更・プロジェクトレポートを書き出す・プロジェクトを削除)が出ませんでした。</b>プロジェクトが6件以上あるときだけ起きます。5件までは一覧がスクロールしないため、右クリックは効いていました</li>
+  <li><b>同じ理由で、「完了」の一覧でリールを右クリックしてもメニュー(このジョブを再開・クリップブラウザを開く・MHL出力・レポートPDF・リストから削除)が出ませんでした。</b>こちらは報告がありませんでしたが、同じ作りだったので一緒に直しました。左クリックで内訳が開くのは今までと変わりません</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/v1.5.13/dotLab-1.5.13.dmg" length="5725277" type="application/octet-stream" sparkle:edSignature="opbMm9/R1nb01+gX8DHS9CjwocrNP0PEkDL4fAkoXHIjJQVPKs7fXFHuIaE3vgTnqu+deghdhWcoeOuV/V2YCQ=="/>
+            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/v1.5.14/dotLab-1.5.14.dmg" length="5727662" type="application/octet-stream" sparkle:edSignature="6NXv0SIzKnryiqB3LvbGFearwMKDhNL/7vDaRoREkVLF/b9yhrMmyGfhLUu8Q4HjNwqnc9nuQK9wR8nWgkqJDA=="/>
         </item>
     </channel>
 </rss>
