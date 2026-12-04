@@ -28,6 +28,18 @@ a:hover { text-decoration:underline; }
 <a class="back" href="/en/">← .Lab</a>
 <h1>Release notes</h1>
 <p class="lead">Every .Lab release, newest first.</p>
+<div class="rel" id="1.5.15">
+<div class="ver"><h2>.Lab 1.5.15</h2>
+<span class="date">2026-12-04</span>
+<a class="anchor" href="#1.5.15">#</a></div>
+<p>Fixes right-click menus not opening on macOS 14 (Sonoma). 1.5.14 said this was fixed, but it was not — we had the cause wrong. Sorry about that.</p>
+
+<ul>
+  <li><b>Right-clicking a project name in the main window did not open its menu (Rename, Export Project Report, Delete Project).</b> This only happened with six or more projects. With five or fewer it worked, so it looked as though it broke on the day you created your sixth project. It does not happen on macOS 15 or later</li>
+  <li><b>The project list in the sidebar now shows the five most recent projects by default.</b> With more than five, a "Show N more" row appears below them. Click it to list the rest, click again to collapse. The project you have selected is always shown, even if it is not among the five</li>
+  <li><b>1.5.14 said the same fix also covered right-clicking a reel in the Completed list. That was wrong.</b> The cause was different, so it is not fixed. We also have not been able to confirm whether that one actually fails on macOS 14. If you see it, please write to support.lab@kotetsu.work</li>
+</ul>
+</div>
 <div class="rel" id="1.5.14">
 <div class="ver"><h2>.Lab 1.5.14</h2>
 <span class="date">2026-12-03</span>

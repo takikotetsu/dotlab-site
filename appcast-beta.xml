@@ -3,22 +3,23 @@
     <channel>
         <title>dotLab</title>
         <item>
-            <title>1.5.14</title>
-            <pubDate>Thu, 03 Dec 2026 17:03:53 +0900</pubDate>
+            <title>1.5.15</title>
+            <pubDate>Fri, 04 Dec 2026 14:30:10 +0900</pubDate>
             <sparkle:fullReleaseNotesLink>https://dotlab.kotetsu.work/release-notes/</sparkle:fullReleaseNotesLink>
             <sparkle:phasedRolloutInterval>172800</sparkle:phasedRolloutInterval>
-            <sparkle:version>387</sparkle:version>
-            <sparkle:shortVersionString>1.5.14</sparkle:shortVersionString>
+            <sparkle:version>391</sparkle:version>
+            <sparkle:shortVersionString>1.5.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>.Lab 1.5.14</h2>
-<p>macOS 14 (Sonoma) で、右クリックのメニューが出なかったのを直しました。macOS 15 以降では起きていません。</p>
+            <description><![CDATA[<h2>.Lab 1.5.15</h2>
+<p>macOS 14 (Sonoma) で右クリックのメニューが出なかった件を直しました。1.5.14 でも「直した」と書きましたが、原因の読み違いで<b>直っていませんでした。</b>申し訳ありません。</p>
 
 <ul>
-  <li><b>メインウィンドウでプロジェクト名を右クリックしても、メニュー(名前を変更・プロジェクトレポートを書き出す・プロジェクトを削除)が出ませんでした。</b>プロジェクトが6件以上あるときだけ起きます。5件までは一覧がスクロールしないため、右クリックは効いていました</li>
-  <li><b>同じ理由で、「完了」の一覧でリールを右クリックしてもメニュー(このジョブを再開・クリップブラウザを開く・MHL出力・レポートPDF・リストから削除)が出ませんでした。</b>こちらは報告がありませんでしたが、同じ作りだったので一緒に直しました。左クリックで内訳が開くのは今までと変わりません</li>
+  <li><b>メインウィンドウでプロジェクト名を右クリックしても、メニュー(名前を変更・プロジェクトレポートを書き出す・プロジェクトを削除)が出ませんでした。</b>プロジェクトが6件以上あるときだけ起きていました。5件までは出ていたので、6件目を作った日から出なくなったように見えます。macOS 15 以降では起きていません</li>
+  <li><b>サイドバーのプロジェクト一覧は、既定で最近5件までを表示するようにしました。</b>6件以上あるときは下に「他 N 件を表示」が出ます。押すと残りが並び、もう一度押すと畳みます。いま選んでいるプロジェクトは、5件に入っていなくても必ず表示されます</li>
+  <li><b>1.5.14 で「「完了」の一覧でリールを右クリックしてもメニューが出ない件も一緒に直した」と書きましたが、あれは誤りです。</b>原因が違っていたので直っていません。この箇所については、macOS 14 で実際に出ていないのかどうかも確かめられていません。お気づきの方は support.lab@kotetsu.work までお知らせください</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/v1.5.14/dotLab-1.5.14.dmg" length="5727662" type="application/octet-stream" sparkle:edSignature="6NXv0SIzKnryiqB3LvbGFearwMKDhNL/7vDaRoREkVLF/b9yhrMmyGfhLUu8Q4HjNwqnc9nuQK9wR8nWgkqJDA=="/>
+            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/v1.5.15/dotLab-1.5.15.dmg" length="5730441" type="application/octet-stream" sparkle:edSignature="/RkCLQ3xZ1omjk9u9LIPFd7RYBbkxLGO7M6jsL3EA/ov4PVjBWXG1bd5O4fE2fz+Oc+F1QJoljYa7ONvSpwHCg=="/>
         </item>
     </channel>
 </rss>
