@@ -28,6 +28,18 @@ a:hover { text-decoration:underline; }
 <a class="back" href="/en/">← .Lab</a>
 <h1>Release notes</h1>
 <p class="lead">Every .Lab release, newest first.</p>
+<div class="rel" id="1.5.16">
+<div class="ver"><h2>.Lab 1.5.16</h2>
+<span class="date">2026-12-12</span>
+<a class="anchor" href="#1.5.16">#</a></div>
+<p>Three bug fixes. No new features.</p>
+
+<ul>
+  <li><b>The periodic license check could deactivate this Mac even though nothing was wrong with the key.</b> When .Lab starts (if 24 hours or more have passed since the last check), it asks the store (Polar) whether the license is still valid. If that request was blocked on the way (403), or the address it asks was not found (404), .Lab read it as "the key is invalid" and removed the activation. From now on the activation is removed only when Polar answers that this key is invalid. Any other reply leaves the activation untouched</li>
+  <li><b>In Sync, choosing a working folder as the source could show "This folder looks like camera media".</b> It appeared whenever the folder contained clips named the way ARRI cameras name them, such as offline media. It now appears only when you choose a card itself, or a folder inside a card. The notice is informational: Sync can still be started while it is shown, as before</li>
+  <li><b>Report PDFs, MHL files and --json output made with the bundled command-line tool (offload-cli) recorded the creating version as "1.5.5".</b> The number had been stuck there since 1.5.6. They now record the same version as the app. Reports and MHL files made from the main window were already correct</li>
+</ul>
+</div>
 <div class="rel" id="1.5.15">
 <div class="ver"><h2>.Lab 1.5.15</h2>
 <span class="date">2026-12-04</span>
