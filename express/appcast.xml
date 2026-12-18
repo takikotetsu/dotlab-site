@@ -3,12 +3,20 @@
     <channel>
         <title>dotLab Express</title>
         <item>
-            <title>1.0.0</title>
-            <pubDate>Fri, 18 Dec 2026 16:31:21 +0900</pubDate>
-            <sparkle:version>574</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <title>1.1.0</title>
+            <pubDate>Fri, 18 Dec 2026 18:04:14 +0900</pubDate>
+            <sparkle:version>579</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/express-v1.0.0/dotLabExpress-1.0.0.zip" length="2907862" type="application/octet-stream" sparkle:edSignature="2BkF592roQe5JkXubDqQ3chq7JikIMk52WyZJ7cRnTHcR6mB+jcuaQyNeMjcXTQ38X5Vlk625pawuTWnJpiqAA=="/>
+            <description><![CDATA[<h3>.Lab Express 1.1.0</h3>
+<ul>
+<li><b>監視モードを入れました。</b>「監視」にチェックを入れて開始すると、止めるまでコピー元を見張り、増えたファイル・変わったファイルをコピーし続けます。</li>
+<li>同期で監視しているときは、コピー元から消えたファイルをコピー先からも消します。コピー元が見えないとき・0 件に見えるときは、何も消さずに待ちます。</li>
+<li>書き換えられてから 10 秒経っていないファイルは、書き込み中とみなして次の巡回でコピーします。</li>
+<li>Mac が明るい表示の設定のときは、白系の画面になります。</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/express-v1.1.0/dotLabExpress-1.1.0.zip" length="3009358" type="application/octet-stream" sparkle:edSignature="loSrMHM5Zz2e+aI5EKquu32IW/VCm1zB/uVjuTxrvc8ni40SqeSJ1OW5+cf6ItQX86unVnI/fijfArEHK1XDAg=="/>
         </item>
     </channel>
 </rss>
