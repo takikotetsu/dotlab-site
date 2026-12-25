@@ -3,31 +3,23 @@
     <channel>
         <title>dotLab</title>
         <item>
-            <title>1.5.17</title>
-            <pubDate>Sat, 19 Dec 2026 15:52:16 +0900</pubDate>
+            <title>1.5.18</title>
+            <pubDate>Fri, 25 Dec 2026 13:03:43 +0900</pubDate>
             <sparkle:fullReleaseNotesLink>https://dotlab.kotetsu.work/release-notes/</sparkle:fullReleaseNotesLink>
             <sparkle:phasedRolloutInterval>172800</sparkle:phasedRolloutInterval>
-            <sparkle:version>417</sparkle:version>
-            <sparkle:shortVersionString>1.5.17</sparkle:shortVersionString>
+            <sparkle:version>427</sparkle:version>
+            <sparkle:shortVersionString>1.5.18</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>.Lab 1.5.17</h2>
-<p>不具合の修正が中心です。</p>
+            <description><![CDATA[<h2>.Lab 1.5.18</h2>
 
 <ul>
-  <li>カードを挿したまま .Lab を開くと、起動しないことがあったのを直しました</li>
-  <li>メインウィンドウでの取り込み: コピー先に、ソースそのもの・ソースの中のフォルダ・同じ場所を2つ、は選べないようにしました</li>
-  <li>Sync: コピー先に「元フォルダが入っているフォルダ」は選べないようにしました</li>
-  <li>メインウィンドウでの取り込み: ソース再読ベリファイで一致しなかったファイルを、照合済みにせず、どのファイルかを表示するようにしました。ジョブを再開すると、そのファイルを取り直します</li>
-  <li>メインウィンドウでの取り込み: ソースの読み直しのあいだも、進み具合・速さ・残り時間を表示するようにしました</li>
-  <li>メインウィンドウでの取り込み: 残り時間の見積もりを、実際に近づけました</li>
-  <li>メインウィンドウでの取り込み: コピー先の1つが止まったとき、どのコピー先がなぜ止まったかを表示するようにしました</li>
-  <li>メインウィンドウでの取り込みと Sync: コピー先のドライブの一時的なエラーでは、すぐに止めず、少し待ってやり直すようにしました</li>
-  <li>メインウィンドウのカード情報: 「クリップ」の数が全ファイル数になっていたのを直し、クリップ数とファイル数を分けて表示するようにしました</li>
-  <li>コマンドラインツール(offload-cli)で作るレポートが、.Lab の言語設定に従うようにしました</li>
-  <li>新しい操作: メインウィンドウでの取り込みで、進行中のジョブだけ、ソースの読み直しを飛ばせるようにしました。飛ばしたジョブには、その印が付きます</li>
+  <li>Sync: ウィンドウを閉じて開き直すと、同期を始められないことがあったのを直しました</li>
+  <li>Sync で、元から消えたら「コピー先からも消す」にしているとき: コピー先から消せなかったファイルがあると、「差分なし」ではなく、その件数を表示するようにしました</li>
+  <li>プロジェクトのレポート: 1 ページ目に、映像と音声のクリップ数・容量・尺の合計と、カメラ・形式ごとの内訳を載せるようにしました。尺を読めない形式は、その本数を分けて表示します</li>
+  <li>メニューの「ウインドウ」→「ディスク速度チェック…」で、選んだディスクの書き込みと読み込みの速さを測れるようになりました。メインウィンドウでの取り込みや Sync がコピーしているあいだは測れません</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/v1.5.17/dotLab-1.5.17.dmg" length="6019533" type="application/octet-stream" sparkle:edSignature="KdRuPHBtY0m/FCYqYXByY1zawYLAJxoI3T6wQ57qrT+qmsGIM0q4Z1DOg22mYMax7k1nngSntuc1DldapuNUDw=="/>
+            <enclosure url="https://github.com/takikotetsu/dotlab-site/releases/download/v1.5.18/dotLab-1.5.18.dmg" length="6371666" type="application/octet-stream" sparkle:edSignature="6jUpHEA9THsxMOy/smyK0HCCC/Ap+sdQIPo+gQ+CwEOnxDegQzDEnd+8paM//wWKBAXTwzmJhHq91tKO/8L9Bw=="/>
         </item>
     </channel>
 </rss>
